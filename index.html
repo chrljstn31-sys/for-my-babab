@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>For You ♡ | December 12, 2026</title>
+  <link id="site-favicon" rel="icon" type="image/svg+xml" href="assets/kitty/kitty-face.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fredoka:wght@400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Reusable decorative SVG icons (bows, ribbons, hearts, flowers, stars only — never Hello Kitty) -->
+  <svg aria-hidden="true" class="svg-sprite">
+    <defs>
+      <linearGradient id="bow-redpink" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#ff6b9a" />
+        <stop offset="100%" stop-color="#e63e78" />
+      </linearGradient>
+      <linearGradient id="heart-pastel" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#ffa6ca" />
+        <stop offset="100%" stop-color="#ff629c" />
+      </linearGradient>
+
+      <!-- Red-Pink Hello Kitty Style Bow -->
+      <symbol id="icon-bow" viewBox="0 0 120 76">
+        <path d="M52 40 L32 70 L46 66 L56 45 Z" fill="#e63e78" />
+        <path d="M68 40 L88 70 L74 66 L64 45 Z" fill="#e63e78" />
+        <path d="M56 34 C38 8, 8 10, 8 32 C8 54, 38 56, 56 38 Z" fill="url(#bow-redpink)" stroke="#fff6f9" stroke-width="2.5" />
+        <path d="M64 34 C82 8, 112 10, 112 32 C112 54, 82 56, 64 38 Z" fill="url(#bow-redpink)" stroke="#fff6f9" stroke-width="2.5" />
+        <path d="M46 34 C34 21, 20 22, 20 32 C20 42, 34 43, 46 36 Z" fill="#ff9ec0" opacity="0.45" />
+        <path d="M74 34 C86 21, 100 22, 100 32 C100 42, 86 43, 74 36 Z" fill="#ff9ec0" opacity="0.45" />
+        <rect x="49" y="23" width="22" height="24" rx="11" fill="#ec4781" stroke="#fff6f9" stroke-width="2.5" />
+        <ellipse cx="56" cy="30" rx="3" ry="4" fill="#ffd2e3" opacity="0.7" />
+      </symbol>
+
+      <!-- Pastel Heart -->
+      <symbol id="icon-heart" viewBox="0 0 64 64">
+        <path fill="url(#heart-pastel)" d="M32 56S7 39.8 7 22.3C7 13.7 13.8 7.5 21.8 7.5c4.6 0 8.5 2.3 10.2 5.6 1.7-3.3 5.6-5.6 10.2-5.6 8 0 14.8 6.2 14.8 14.8C57 39.8 32 56 32 56Z" />
+        <ellipse cx="21" cy="19" rx="4.5" ry="2.6" transform="rotate(-30 21 19)" fill="#ffffff" opacity="0.5" />
+      </symbol>
+
+      <!-- 5-Petal Flower -->
+      <symbol id="icon-flower" viewBox="0 0 64 64">
+        <g fill="#ffb6d5">
+          <circle cx="32" cy="14" r="10" />
+          <circle cx="49" cy="26" r="10" />
+          <circle cx="42" cy="46" r="10" />
+          <circle cx="22" cy="46" r="10" />
+          <circle cx="15" cy="26" r="10" />
+        </g>
+        <circle cx="32" cy="32" r="9" fill="#ffe48f" stroke="#fff9fb" stroke-width="2" />
+      </symbol>
+
+      <!-- 4-Point Sparkle / Star -->
+      <symbol id="icon-sparkle" viewBox="0 0 48 48">
+        <path fill="#ffd6e7" d="M24 2 C25.5 16, 32 22.5, 46 24 C32 25.5, 25.5 32, 24 46 C22.5 32, 16 25.5, 2 24 C16 22.5, 22.5 16, 24 2 Z" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Ambient Floating Hearts & Sparkles + Celebration Burst Layer -->
+  <div id="ambient-layer" class="ambient-layer" aria-hidden="true"></div>
+  <div id="burst-layer" class="burst-layer" aria-hidden="true"></div>
+
+  <!-- Background Music Audio + Floating Bow Mute Button -->
+  <audio id="bg-music" loop preload="auto"></audio>
+  <button
+    type="button"
+    id="music-toggle-btn"
+    class="music-toggle-btn is-hidden"
+    aria-label="Mute or unmute background music"
+    aria-pressed="false"
+  >
+    <img id="hk-music-bow" class="music-bow-img is-hidden" alt="" aria-hidden="true" />
+    <svg id="music-bow-fallback" class="music-bow-svg" aria-hidden="true"><use href="#icon-bow" /></svg>
+    <span id="music-status-icon" class="music-status-icon" aria-hidden="true">♪</span>
+  </button>
+
+  <!-- =====================================================================
+       MAIN GIFT HUB (CENTERED ENVELOPE + GUIDING PROMPT)
+       ===================================================================== -->
+  <main id="gift-hub" class="gift-hub">
+    <img id="hk-opening-wave" class="hk-sticker hk-opening-wave is-hidden" alt="" aria-hidden="true" />
+    <img id="hk-opening-letter" class="hk-sticker hk-opening-letter is-hidden" alt="" aria-hidden="true" />
+
+    <header class="hub-header">
+      <p id="opening-top-text" class="opening-top-text">
+        A little something for you, My Babab. ♡
+      </p>
+    </header>
+
+    <section id="envelope-stage" class="envelope-stage" aria-label="Interactive gift envelope">
+      <div class="envelope-scene">
+        <svg class="scene-decor scene-sparkle-1" aria-hidden="true"><use href="#icon-sparkle" /></svg>
+        <svg class="scene-decor scene-sparkle-2" aria-hidden="true"><use href="#icon-sparkle" /></svg>
+        <svg class="scene-decor scene-flower-1" aria-hidden="true"><use href="#icon-flower" /></svg>
+        <svg class="scene-decor scene-flower-2" aria-hidden="true"><use href="#icon-flower" /></svg>
+
+        <!-- Phase 2 Realistic Layered Interactive Envelope (back to front) -->
+        <div id="envelope-assembly" class="envelope-assembly" data-stage="ribbon">
+          <!-- Peeking Hello Kitty behind the top edge of the envelope -->
+          <img id="hk-peeking-kitty" class="hk-sticker hk-peeking-kitty is-hidden" alt="" aria-hidden="true" />
+
+          <!-- Layer 1: Envelope Back + Patterned Inner Lining -->
+          <div class="env-back" aria-hidden="true">
+            <div class="env-inner-lining"></div>
+          </div>
+
+          <!-- Layer 2: Papers Stack (clipped at bottom/sides, behind front pocket until pulled above its rim) -->
+          <div id="env-papers-well" class="env-papers-well">
+            <!-- Populated with the 5 pullable papers in script.js -->
+          </div>
+
+          <!-- Layer 3: Front Pocket (opaque paper folds hiding papers behind it) -->
+          <div class="env-front-pocket" aria-hidden="true">
+            <div class="env-pocket-left"></div>
+            <div class="env-pocket-right"></div>
+            <div class="env-pocket-bottom"></div>
+            <div class="env-pocket-trim"></div>
+          </div>
+
+          <!-- Layer 4: 3D Top Flap + Hello Kitty Seal Sticker -->
+          <div
+            id="env-flap"
+            class="env-flap"
+            role="button"
+            tabindex="-1"
+            aria-label="Open envelope flap"
+          >
+            <div class="env-flap-triangle">
+              <div class="env-flap-lining"></div>
+            </div>
+            <div id="env-seal" class="env-seal">
+              <img id="hk-envelope-seal" class="hk-sticker hk-seal-img is-hidden" alt="" aria-hidden="true" />
+              <span class="seal-fallback-heart" aria-hidden="true">♡</span>
+            </div>
+          </div>
+
+          <!-- Layer 5: Ribbon & Bow on Top (Step A: Untie) -->
+          <div
+            id="env-ribbon"
+            class="env-ribbon"
+            role="button"
+            tabindex="0"
+            aria-label="Untie the ribbon"
+          >
+            <div class="ribbon-band-left"></div>
+            <div class="ribbon-band-right"></div>
+            <div class="ribbon-band-vertical"></div>
+            <div class="ribbon-band-vertical-bottom"></div>
+            <div class="ribbon-bow-knot">
+              <img id="hk-ribbon-bow" class="hk-sticker ribbon-bow-img is-hidden" alt="" aria-hidden="true" />
+              <svg id="ribbon-bow-fallback" class="ribbon-bow-svg" aria-hidden="true"><use href="#icon-bow" /></svg>
+              <span class="ribbon-untie-pill">Untie ♡</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p id="opening-bottom-text" class="opening-bottom-text">
+        Untie the ribbon ♡ (drag or tap)
+      </p>
+
+      <div class="fallback-actions">
+        <button type="button" id="next-item-btn" class="next-fallback-btn">
+          <span id="next-item-btn-text">Next ♡</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       ITEM EXPERIENCE MODAL (OPENS EACH OF THE 5 ITEMS)
+       ===================================================================== -->
+  <div
+    id="item-modal"
+    class="item-modal is-hidden"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-labelledby="modal-item-title"
+  >
+    <div id="item-modal-backdrop" class="item-modal-backdrop"></div>
+    <div class="item-modal-shell">
+      <button
+        type="button"
+        id="item-modal-close"
+        class="item-modal-close"
+        aria-label="Close and save to keepsakes"
+      >
+        ×
+      </button>
+
+      <div id="item-modal-body" class="item-modal-body">
+        <h2 id="modal-item-title" class="sr-only">Gift Item</h2>
+        <!-- Active item view rendered cleanly by script.js -->
+      </div>
+
+      <div class="item-modal-footer">
+        <button type="button" id="item-keep-btn" class="item-keep-btn">
+          Back to Envelope ♡
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       DRAWING LIGHTBOX (CLICK TO ENLARGE)
+       ===================================================================== -->
+  <div
+    id="drawing-lightbox"
+    class="drawing-lightbox is-hidden"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-labelledby="lightbox-caption"
+  >
+    <div id="lightbox-backdrop" class="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <button
+        type="button"
+        id="lightbox-close-btn"
+        class="lightbox-close-btn"
+        aria-label="Close enlarged drawing"
+      >
+        ×
+      </button>
+      <div class="lightbox-frame">
+        <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

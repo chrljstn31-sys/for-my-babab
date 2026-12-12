@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 150">
+  <!-- Tiny crisp Hello Kitty face optimized for small pattern/divider/bullet sizes -->
+  <g transform="translate(-10 -8)">
+    <path
+      d="M 48 74
+         C 43 56, 44 37, 50 35
+         C 57 33, 70 43, 79 54
+         C 92 50, 108 50, 121 54
+         C 130 43, 143 33, 150 35
+         C 156 37, 157 56, 152 74
+         C 162 87, 164 108, 154 123
+         C 143 139, 123 144, 100 144
+         C 77 144, 57 139, 46 123
+         C 36 108, 38 87, 48 74 Z"
+      fill="#ffffff"
+      stroke="#3e2c35"
+      stroke-width="5.5"
+      stroke-linejoin="round"
+    />
+    <ellipse cx="72" cy="101" rx="6.4" ry="8.6" fill="#2b1d24" />
+    <ellipse cx="128" cy="101" rx="6.4" ry="8.6" fill="#2b1d24" />
+    <ellipse cx="100" cy="110" rx="8.2" ry="5.6" fill="#ffd24c" stroke="#3e2c35" stroke-width="3.5" />
+    <g stroke="#3e2c35" stroke-width="4.5" stroke-linecap="round">
+      <line x1="47" y1="93" x2="24" y2="88" />
+      <line x1="45" y1="103" x2="22" y2="103" />
+      <line x1="48" y1="113" x2="25" y2="118" />
+      <line x1="153" y1="93" x2="176" y2="88" />
+      <line x1="155" y1="103" x2="178" y2="103" />
+      <line x1="152" y1="113" x2="175" y2="118" />
+    </g>
+    <g transform="translate(139 54) rotate(24)">
+      <path d="M -6 0 C -18 -17, -33 -13, -33 0 C -33 13, -18 17, -6 0 Z" fill="#ff4f8b" stroke="#3e2c35" stroke-width="4.4" stroke-linejoin="round" />
+      <path d="M 6 0 C 18 -17, 33 -13, 33 0 C 33 13, 18 17, 6 0 Z" fill="#ff4f8b" stroke="#3e2c35" stroke-width="4.4" stroke-linejoin="round" />
+      <ellipse cx="0" cy="0" rx="9.5" ry="9" fill="#ff669a" stroke="#3e2c35" stroke-width="4.4" />
+    </g>
+  </g>
+</svg>

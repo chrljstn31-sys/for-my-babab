@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 74">
+  <g transform="translate(55 37)">
+    <path
+      d="M -9 0 C -26 -28, -48 -22, -48 0 C -48 22, -26 28, -9 0 Z"
+      fill="#ff4f8b"
+      stroke="#3e2c35"
+      stroke-width="3.6"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M 9 0 C 26 -28, 48 -22, 48 0 C 48 22, 26 28, 9 0 Z"
+      fill="#ff4f8b"
+      stroke="#3e2c35"
+      stroke-width="3.6"
+      stroke-linejoin="round"
+    />
+    <circle cx="-19" cy="0" r="5" fill="#ff99bc" />
+    <circle cx="19" cy="0" r="5" fill="#ff99bc" />
+    <ellipse cx="0" cy="0" rx="13" ry="12" fill="#ff669a" stroke="#3e2c35" stroke-width="3.6" />
+  </g>
+</svg>
